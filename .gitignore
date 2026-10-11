@@ -1,0 +1,8 @@
+# Shim & Local dev
+powershell.cmd
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
