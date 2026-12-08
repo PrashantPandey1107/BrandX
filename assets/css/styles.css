@@ -1,45 +1,29 @@
-/* ==========================================================================
-   BRANDX — Premium Solar Energy Design System & Stylesheet
-   Contest Entry: Colour-led, Organic, Nature-Inspired, Editorial & High-Conversion
-   ========================================================================== */
 
-/* --------------------------------------------------------------------------
-   0. DESIGN TOKENS & CSS CUSTOM PROPERTIES
-   Strictly following contest holder's non-negotiable color rules:
-   - NO GREY used anywhere.
-   - Predominantly light (Warm Ivory & Warm White ~45%)
-   - Deep earthy contrast (Forest Sage & Deep Forest ~25%)
-   - Vibrant warm accents (Terracotta ~15%, Solar Gold ~10%, Soft Olive ~5%)
-   -------------------------------------------------------------------------- */
 :root {
-  /* Brand Core Palette */
+
   --warm-ivory: #F5EBDD;        /* Primary page background */
-  --warm-white: #FFF9F0;        /* Card surfaces, form container, text on dark */
-  --warm-white-muted: #F2E4D2;  /* Subtle warm card divider */
-  --forest-sage: #526746;       /* Brand accent, headings, trust badges */
-  --forest-sage-tint: #405236;  /* Deeper sage for high contrast text */
-  --deep-forest: #294632;       /* Feature dark section & footer */
+  --warm-white: #FFF9F0;        
+  --warm-white-muted: #F2E4D2; 
+  --forest-sage: #526746;      
+  --forest-sage-tint: #405236;  
+  --deep-forest: #294632;       
   --deep-forest-light: #34573f; /* Hover states in dark sections */
-  --terracotta: #B96F4B;        /* Impact section, hero accent, warm emphasis */
-  --terracotta-dark: #A15937;   /* Hover state for terracotta elements */
-  --terracotta-light: #F4E5DC;  /* Soft terracotta pill backgrounds */
-  --solar-gold: #D9AD48;        /* Primary CTA buttons, key highlights */
+  --terracotta: #B96F4B;      
+  --terracotta-dark: #A15937;   
+  --terracotta-light: #F4E5DC;  
+  --solar-gold: #D9AD48;        /* Primary CTA buttons, key highlights*/
   --solar-gold-hover: #C59837;  /* Hover state for solar gold */
-  --solar-gold-soft: #F9F1DC;   /* Soft gold badge background */
-  --earth-brown: #49392D;       /* High-contrast headlines and body text */
-  --earth-brown-muted: #6E5B4D; /* Secondary body text & metadata */
-  --earth-brown-light: #8E7A6C; /* Subtle captions */
-  --soft-olive: #D8DCC0;        /* Secondary panels, soft transitions, no grey */
-  --soft-olive-light: #E7EACF;  /* Light olive decorative surfaces */
-  
-  /* Borders and Dividers - Organic & Warm (NO GREY) */
+  --solar-gold-soft: #F9F1DC;   
+  --earth-brown: #49392D;       
+  --earth-brown-muted: #6E5B4D; 
+  --earth-brown-light: #8E7A6C;
+  --soft-olive: #D8DCC0;       
+  --soft-olive-light: #E7EACF;  
   --border-warm: rgba(73, 57, 45, 0.14);
   --border-warm-light: rgba(73, 57, 45, 0.08);
   --border-dark: rgba(255, 249, 240, 0.16);
   --border-terracotta: rgba(185, 111, 75, 0.25);
   --border-gold: rgba(217, 173, 72, 0.35);
-
-  /* Shadows - Warm and Soft */
   --shadow-sm: 0 2px 8px rgba(73, 57, 45, 0.05);
   --shadow-md: 0 8px 24px rgba(73, 57, 45, 0.08);
   --shadow-lg: 0 16px 40px rgba(73, 57, 45, 0.12);
@@ -65,9 +49,6 @@
   --transition-smooth: 0.5s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* --------------------------------------------------------------------------
-   1. RESET & BASE STYLES
-   -------------------------------------------------------------------------- */
 *, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
@@ -119,9 +100,7 @@ ul, ol {
   list-style: none;
 }
 
-/* --------------------------------------------------------------------------
-   2. TYPOGRAPHY SYSTEM
-   -------------------------------------------------------------------------- */
+
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-serif);
   font-weight: 400;
@@ -205,9 +184,6 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--earth-brown-muted);
 }
 
-/* --------------------------------------------------------------------------
-   3. LAYOUT & CONTAINERS
-   -------------------------------------------------------------------------- */
 .container {
   width: 100%;
   max-width: var(--container-max);
@@ -229,8 +205,6 @@ h1, h2, h3, h4, h5, h6 {
 .section-spacing-bottom {
   padding-bottom: clamp(4.5rem, 7vw, 6.75rem);
 }
-
-/* Organic Dividers & Wave Boundaries */
 .organic-divider-top {
   position: absolute;
   top: 0;
@@ -249,9 +223,6 @@ h1, h2, h3, h4, h5, h6 {
   line-height: 0;
 }
 
-/* --------------------------------------------------------------------------
-   4. BUTTON & CTA STYLES
-   -------------------------------------------------------------------------- */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -329,15 +300,11 @@ h1, h2, h3, h4, h5, h6 {
   width: 100%;
 }
 
-/* Accessible Focus States */
 a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
   outline: 2.5px solid var(--solar-gold);
   outline-offset: 3px;
 }
 
-/* --------------------------------------------------------------------------
-   5. NAVIGATION & BRAND HEADER (Section 01)
-   -------------------------------------------------------------------------- */
 .site-header {
   position: sticky;
   top: 0;
@@ -365,7 +332,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   margin: 0 auto;
 }
 
-/* BrandX Custom Logo */
 .brand-logo {
   display: flex;
   align-items: center;
@@ -405,7 +371,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   margin-top: 2px;
 }
 
-/* Navigation Links */
 .nav-menu {
   display: flex;
   align-items: center;
@@ -507,10 +472,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   color: var(--terracotta);
 }
 
-/* --------------------------------------------------------------------------
-   6. HERO SECTION (Section 02)
-   “Powering a Cleaner, Brighter Future”
-   -------------------------------------------------------------------------- */
 .hero-section {
   position: relative;
   padding-top: clamp(2.5rem, 5vw, 4.5rem);
@@ -518,7 +479,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   overflow: hidden;
 }
 
-/* Background Organic Shapes */
 .hero-bg-shape-1 {
   position: absolute;
   top: -10%;
@@ -626,8 +586,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   color: var(--earth-brown);
   line-height: 1.25;
 }
-
-/* Right Hero Visual Art-Direction */
 .hero-visual-wrapper {
   position: relative;
 }
@@ -635,7 +593,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .hero-image-card {
   position: relative;
   width: 100%;
-  padding-bottom: 78%; /* Aspect ratio container */
+  padding-bottom: 78%; 
   border-radius: 40px 12px 60px 20px;
   overflow: hidden;
   box-shadow: var(--shadow-lg);
@@ -657,7 +615,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   transform: scale(1.025);
 }
 
-/* Overlapping Leaf Badge (Forest Sage) */
 .hero-badge-leaf {
   position: absolute;
   bottom: -22px;
@@ -765,11 +722,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   margin-right: 18px;
   transform: rotate(20deg);
 }
-
-/* --------------------------------------------------------------------------
-   7. BRAND IMPACT SECTION (Section 03)
-   “Making a Real Impact” — Signature Terracotta Section
-   -------------------------------------------------------------------------- */
 .impact-section {
   background-color: var(--terracotta);
   color: var(--warm-white);
@@ -2101,7 +2053,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   }
 }
 
-/* Print Optimization */
 @media print {
   .site-header, .back-to-top, .modal-overlay, .mobile-toggle {
     display: none !important;
